@@ -89,11 +89,10 @@ En China continental, después de hacer clic en «Confirmar Pago», la página m
 - Con puntos también puedes renovar por meses (cuentan como 30 días) o por años (cuentan como 365 días), pero los puntos no tienen descuento.
 - A quién le conviene: a quien solo lo usa unos diez días al mes, o a quien solo lo necesita unos días antes de volver a China. Si lo usas a diario, la suscripción mensual sale mejor; en el plan Básico, si lo usas más de 14 días al mes, conviene suscribirse por meses.
 
-## Prueba gratuita, recompensa por invitación y servicio incluido con el router
+## Prueba gratuita y recompensa por invitación
 
 - Prueba: solicítala en la página de inicio tras registrarte, sin tarjeta de crédito; se envía un código de prueba a tu correo y lo activas introduciendo el código de 6 dígitos; una vez por cuenta, 30 minutos; durante la prueba no se puede usar el router.
 - Invitación: cuando un amigo se registra con tu enlace de recomendación y completa su primer pago, tú y tu amigo recibís 15 puntos cada uno, directamente en el saldo de puntos, igual en todos los planes y sin límite de personas. El plan Básico gasta 1 punto al día, así que 15 puntos equivalen a unos 15 días y puedes usarlos para renovar por días.
-- El servicio incluido con la compra del router (modelos de 2 años) se convierte en proporción inversa al múltiplo de precio, así que el valor es el mismo en cualquier plan: Básico 2 años, Estándar 12 meses, Pro 6 meses, Élite 3 meses, Empresa 1 mes; Supremo no incluye tiempo extra.
 
 ## Tras el vencimiento
 
