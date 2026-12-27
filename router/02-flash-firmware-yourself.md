@@ -9,7 +9,7 @@ Esta guía es para quien ya tiene un router cuyo modelo está en la lista de com
 ## Antes de empezar
 
 - **Comprueba que tu modelo es compatible.** Inicia sesión, abre la sección **Router** y busca tu modelo por marca. La revisión de hardware que va tras el nombre del modelo (v1, v2, etc.) también tiene que coincidir.
-- **Tu cuenta tiene que estar activa.** Los seis planes de pago pueden usar router (la prueba gratuita no).
+- **Tu cuenta tiene que estar activa.** Los cuatro planes de pago pueden usar router (la prueba gratuita no).
 - **Ten a mano un cable de red.** El puerto WAN del router va a tu módem o al router de arriba. Durante la instalación es mejor conectar también el ordenador al router por cable; es más estable que el wifi.
 - **Guarda una copia del firmware original.** Descarga el firmware original de tu modelo desde la web del fabricante, por si algún día quieres volver atrás.
 
@@ -84,7 +84,7 @@ Para confirmar que está conectado, abre desde un dispositivo conectado al route
 
 ## Sustituir un router antiguo por uno nuevo
 
-Según el plan, una cuenta puede vincular de 1 a 6 routers (Básico 1, y uno más en cada plan superior). Mientras queden huecos, el router nuevo **se conecta automáticamente** y queda vinculado, sin desvincular nada. Si ya están todos ocupados y quieres poner un router nuevo:
+Según el plan, una cuenta puede vincular de 1 a 4 routers (Individual 1, y uno más en cada plan superior). Mientras queden huecos, el router nuevo **se conecta automáticamente** y queda vinculado, sin desvincular nada. Si ya están todos ocupados y quieres poner un router nuevo:
 
 1. Inicia sesión y abre la sección **Router**; bajo el título «Construir Firmware» está la lista de routers vinculados (con el contador «x / y routers»), una fila por router con el modelo y el final de la MAC.
 2. Haz clic en **Desvincular** al final de la fila del que ya no usas. Puedes hacerlo aunque el router antiguo esté roto o no lo tengas a mano.
@@ -124,11 +124,11 @@ La mayoría de los routers tienen un modo de recuperación: desenchufa la corrie
 
 **¿Puedo volver al firmware original?** Sí. Usa el modo de recuperación descrito en «Si la instalación sale mal» para subir el firmware original.
 
-**¿Puede una cuenta usar dos routers?** Sí, desde el plan Estándar (el Básico solo permite vincular 1): en la sección Router genera el firmware para el modelo del segundo router e instálalo; se vincula automáticamente la primera vez que se conecta.
+**¿Puede una cuenta usar dos routers?** Sí, desde el plan Familiar (el Individual solo permite vincular 1): en la sección Router genera el firmware para el modelo del segundo router e instálalo; se vincula automáticamente la primera vez que se conecta.
 
 **¿Necesito generar uno nuevo si cambio de cuenta?** No. Cierra sesión en la página de administración e inicia sesión con la cuenta nueva.
 
 **¿Las futuras actualizaciones exigen volver a instalar?** Las actualizaciones habituales las recoge el router solo; no tienes que hacer nada. Solo una versión mayor requiere generar un firmware nuevo e instalar una vez el archivo sysupgrade, y la web lo anunciará cuando ocurra.
 
 ---
-Elaborado por el equipo de [LeoTun](https://www.leotun.com/es?utm_source=github&utm_content=router-02) · ¿Dudas? Mira la [página de contacto](https://www.leotun.com/es/contact?utm_source=github&utm_content=router-02) (allí están los grupos, el correo y el soporte) · Regístrate y pruébalo gratis 30 minutos; invita a un amigo que pague y cada uno recibirá 15 puntos (unos 15 días del plan Básico), una promoción sin fecha de fin
+Elaborado por el equipo de [LeoTun](https://www.leotun.com/es?utm_source=github&utm_content=router-02) · ¿Dudas? Mira la [página de contacto](https://www.leotun.com/es/contact?utm_source=github&utm_content=router-02) (allí están los grupos, el correo y el soporte) · Regístrate y pruébalo gratis 30 minutos; invita a un amigo que pague y cada uno recibirá 15 puntos (unos 15 días del plan Individual), una promoción sin fecha de fin

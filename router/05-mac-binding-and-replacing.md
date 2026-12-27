@@ -6,7 +6,7 @@ El acceso por router se vincula a la cuenta mediante la dirección física (MAC)
 
 ## Reglas
 
-- Routers que puede vincular una cuenta según el plan: Básico 1, Estándar 2, Pro 3, Élite 4, Empresa 5, Supremo 6. Mientras queden huecos, un router nuevo se vincula automáticamente la primera vez que se conecta.
+- Routers que puede vincular una cuenta según el plan: Individual 1, Familiar 2, Empresa 3, Supremo 4. Mientras queden huecos, un router nuevo se vincula automáticamente la primera vez que se conecta.
 - Al revés no hay restricción: un mismo router puede usarse con varias cuentas, una detrás de otra (por ejemplo, familiares que inician sesión cada uno con su cuenta).
 - Los clientes como móviles y ordenadores no están sujetos a esta restricción; se cuentan por el número de dispositivos en línea a la vez.
 
@@ -22,4 +22,4 @@ Si el router antiguo está estropeado o no lo tienes a mano, desvincúlalo sin m
 Un «conflicto de vinculación» suele deberse a que ya están todos los huecos de routers ocupados: en la sección Router desvincula uno que no uses, o sube de plan.
 
 ---
-Elaborado por el equipo de [LeoTun](https://www.leotun.com/es?utm_source=github&utm_content=router-05) · ¿Dudas? Mira la [página de contacto](https://www.leotun.com/es/contact?utm_source=github&utm_content=router-05) (allí están los grupos, el correo y el soporte) · Regístrate y pruébalo gratis 30 minutos; invita a un amigo que pague y cada uno recibirá 15 puntos (unos 15 días del plan Básico), una promoción sin fecha de fin
+Elaborado por el equipo de [LeoTun](https://www.leotun.com/es?utm_source=github&utm_content=router-05) · ¿Dudas? Mira la [página de contacto](https://www.leotun.com/es/contact?utm_source=github&utm_content=router-05) (allí están los grupos, el correo y el soporte) · Regístrate y pruébalo gratis 30 minutos; invita a un amigo que pague y cada uno recibirá 15 puntos (unos 15 días del plan Individual), una promoción sin fecha de fin

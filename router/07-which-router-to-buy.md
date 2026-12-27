@@ -2,7 +2,7 @@
 
 > Versión web (más extensa): https://www.leotun.com/es/guides/router?utm_source=github&utm_content=router-07
 
-El router resuelve el problema de «demasiados dispositivos, y algunos no admiten un cliente»: la VPN se configura una sola vez en el router, y la tele, la consola, el altavoz inteligente y el móvil de los mayores de la familia pasan por ella automáticamente, sin instalar nada. Solo hace falta un router en el que se pueda instalar firmware y diez minutos para instalarlo. **Los seis planes de pago pueden usar router, y cada uno permite vincular de 1 a 6.**
+El router resuelve el problema de «demasiados dispositivos, y algunos no admiten un cliente»: la VPN se configura una sola vez en el router, y la tele, la consola, el altavoz inteligente y el móvil de los mayores de la familia pasan por ella automáticamente, sin instalar nada. Solo hace falta un router en el que se pueda instalar firmware y diez minutos para instalarlo. **Los cuatro planes de pago pueden usar router, y cada uno permite vincular de 1 a 4.**
 
 ## Cuándo te conviene y cuándo no
 
@@ -61,11 +61,11 @@ Cuándo no elegirlo: para uno de viaje con dos puertos de cable, el GL-AXT1800; 
 
 ## Preguntas frecuentes
 
-**¿El router cuenta como un dispositivo?** Cada uno ocupa una plaza de la cuenta (según el plan: Básico 2, Estándar 4, Pro 8, Élite 16, Empresa 32, Supremo 64 dispositivos en línea a la vez), y los dispositivos que hay detrás no cuentan por separado.
+**¿El router cuenta como un dispositivo?** Cada uno ocupa una plaza de la cuenta (según el plan: Individual 2, Familiar 4, Empresa 8, Supremo 16 dispositivos en línea a la vez), y los dispositivos que hay detrás no cuentan por separado.
 
 **¿Sirve para ver vídeo de China estando en el extranjero?** Sí, elige la región de China para la línea. El router mete toda la red local en la VPN, y el IPv6 y el DNS de los dispositivos no pueden salir por fuera, así que los avisos de «restricción por derechos de autor» aparecen menos que cuando un móvil se conecta por su cuenta. Consulta la [06](06-unlock-chinese-video-with-router.md).
 
 **¿El firmware tiene una puerta trasera?** Se compila a partir de OpenWrt, añadiendo solo el componente que se conecta a la VPN y las reglas de enrutamiento dividido; la VPN solo registra la duración de la conexión y el tráfico total para la facturación, y no registra lo que visitas.
 
 ---
-Elaborado por el equipo de [LeoTun](https://www.leotun.com/es?utm_source=github&utm_content=router-07) · ¿Dudas? Mira la [página de contacto](https://www.leotun.com/es/contact?utm_source=github&utm_content=router-07) (allí están los grupos, el correo y el soporte) · Regístrate y pruébalo gratis 30 minutos; invita a un amigo que pague y cada uno recibirá 15 puntos (unos 15 días del plan Básico), una promoción sin fecha de fin
+Elaborado por el equipo de [LeoTun](https://www.leotun.com/es?utm_source=github&utm_content=router-07) · ¿Dudas? Mira la [página de contacto](https://www.leotun.com/es/contact?utm_source=github&utm_content=router-07) (allí están los grupos, el correo y el soporte) · Regístrate y pruébalo gratis 30 minutos; invita a un amigo que pague y cada uno recibirá 15 puntos (unos 15 días del plan Individual), una promoción sin fecha de fin
